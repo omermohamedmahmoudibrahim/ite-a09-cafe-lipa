@@ -3,3 +3,5 @@ dist/
 !allergens.txt
 payment.env
 
+todo.md
+style.cs
