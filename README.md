@@ -35,9 +35,6 @@ Omer Mohamed Mahmoud Ibrahim, Thursday group
 
 ![Part 5 - B (initial attempt)](screenshots/06-a-rebase-attempt.png)
 
-![Part 5 - C (rebase editor)](screenshots/06-b-rebase-editor.png)
-
-The initial attempts and the later rebase editor are shown here. The terminal screenshots of the actual conflict and completed rebase are not included.
 
 ## Part 6
 
